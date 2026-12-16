@@ -497,3 +497,4 @@ section{padding:5rem 0}
 .g-badge span{color:#fbbc05}
 .g-badge:hover{border-color:var(--orange)}
 .rv-rec{color:#1877F2;font-weight:700;letter-spacing:0;font-size:.95rem}
+.rv-note{margin-top:.6rem;max-width:60ch;font-size:.95rem;color:#6b5640}
