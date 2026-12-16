@@ -1,3 +1,12 @@
+/* Analytics events (Vercel Web Analytics, cookieless): Call tap, WhatsApp tap */
+(function(){
+  function track(n){try{if(window.va)window.va('event',{name:n})}catch(e){}}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+    if(h.indexOf('tel:')===0)track('Call tap');else if(h.indexOf('https://wa.me/')===0)track('WhatsApp tap');
+  });
+})();
+
 /* Dragonfly Woodcraft: shared site script */
 
 /* Mobile menu */
