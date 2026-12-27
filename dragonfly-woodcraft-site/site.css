@@ -272,7 +272,7 @@ section{padding:5rem 0}
 /* Gallery page */
 .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .gal-grid figure{position:relative;aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:var(--oak)}
-.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;background:linear-gradient(transparent,rgba(43,29,18,.75));color:#fff;font-weight:600}
+.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;background:linear-gradient(transparent,rgba(43,29,18,.75));color:#fff;font-weight:600;pointer-events:none}
 .seq-block{margin-top:3rem}
 .seq-block h3{font-size:1.6rem;margin-bottom:1rem}
 .seq-block .seq-row{grid-template-columns:repeat(5,1fr)}
@@ -487,7 +487,7 @@ section{padding:5rem 0}
 .foot-social a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;transition:transform .15s}
 .foot-social a:hover{transform:scale(1.08)}
 /* Header social buttons hidden on small phones (they stay in the footer) */
-@media(max-width:420px){.nav-social{display:none}.burger{margin-left:auto}}
+@media(max-width:420px){.nav-social{display:none}.nav-social+.burger{margin-left:auto}}
 
 /* Areas: See us on Google */
 .area-google{display:inline-flex;align-items:center;gap:.55rem;margin-top:1rem}
