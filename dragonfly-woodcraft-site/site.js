@@ -66,7 +66,7 @@ document.querySelectorAll('.faq-item').forEach(function(item){
   document.body.appendChild(box);
   var bImg=box.querySelector('img'),bCap=box.querySelector('figcaption'),bCount=box.querySelector('.lb-count'),set=[],i=0,lastFocus=null;
   function caption(el){var f=el.closest('figure,li');var c=f&&f.querySelector('figcaption,span');return c?c.textContent:(el.alt||'')}
-  function show(n){i=(n+set.length)%set.length;var el=set[i];bImg.src=el.currentSrc||el.src;bImg.alt=el.alt;bCap.textContent=caption(el);bCount.textContent=(i+1)+' / '+set.length;
+  function show(n){i=(n+set.length)%set.length;var el=set[i];bImg.src=el.dataset.full||el.currentSrc||el.src;bImg.alt=el.alt;bCap.textContent=caption(el);bCount.textContent=(i+1)+' / '+set.length;
     box.querySelector('.lb-prev').hidden=box.querySelector('.lb-next').hidden=set.length<2}
   function open(el){var g=el.closest(groups);set=[].slice.call(g.parentNode.querySelectorAll(groups.split(',').map(function(s){return s+' img'}).join(','))).filter(function(x){return x.closest(groups)===g});
     if(set.length<2&&g.matches('.svc-detail-photo'))set=[el];lastFocus=document.activeElement;show(set.indexOf(el));box.hidden=false;document.body.style.overflow='hidden';box.querySelector('.lb-close').focus()}
